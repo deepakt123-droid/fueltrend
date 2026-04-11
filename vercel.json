@@ -1,4 +1,4 @@
 {
-  "buildCommand": "cd artifacts/fuel-forecast && pnpm install && pnpm build",
-  "outputDirectory": "artifacts/fuel-forecast/dist"
+  "buildCommand": "npm install -g pnpm && pnpm install && pnpm --filter @workspace/fuel-forecast build",
+  "outputDirectory": "artifacts/fuel-forecast/dist/public"
 }
